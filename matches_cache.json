@@ -1,5 +1,5 @@
 {
- "count": 72,
+ "count": 78,
  "event_locations": {
   "cs2-event-8049": {
    "checked_at": "2026-10-07T16:47:27Z",
@@ -799,11 +799,21 @@
    "name": "IEM Cologne Major 2026",
    "status": "completed"
   },
-  "cs2-event-8412": {
-   "checked_at": "2026-10-07T16:48:19Z",
-   "endsAt": "2026-03-10T23:59:59.000Z",
+  "cs2-event-8302": {
+   "checked_at": "2026-12-06T16:11:33Z",
+   "endsAt": "2026-12-13T23:59:59.000Z",
    "fetched_ids": [],
    "isLan": true,
+   "location": "Singapore",
+   "matches": [],
+   "name": "PGL Major Singapore 2026",
+   "status": "live"
+  },
+  "cs2-event-8412": {
+   "checked_at": "2026-12-06T16:13:20Z",
+   "endsAt": "2026-03-10T23:59:59.000Z",
+   "fetched_ids": [],
+   "isLan": false,
    "location": "Europe (Online)",
    "matches": [],
    "name": "ESL Pro League Season 23 Stage 2",
@@ -836,10 +846,10 @@
    "status": "completed"
   },
   "cs2-event-8876": {
-   "checked_at": "2026-10-07T16:48:54Z",
+   "checked_at": "2026-12-06T16:13:44Z",
    "endsAt": "2026-01-18T23:59:59.000Z",
    "fetched_ids": [],
-   "isLan": true,
+   "isLan": false,
    "location": "Europe (Online)",
    "matches": [
     {
@@ -887,10 +897,10 @@
    "status": "completed"
   },
   "cs2-event-9154": {
-   "checked_at": "2026-10-07T16:46:51Z",
+   "checked_at": "2026-12-06T16:12:26Z",
    "endsAt": "2026-07-26T23:59:59.000Z",
    "fetched_ids": [],
-   "isLan": true,
+   "isLan": false,
    "location": "Europe (Online)",
    "matches": [
     {
@@ -965,7 +975,7 @@
    "source_id": "cs2-match-2389265",
    "start": "2026-01-16T12:55:00+00:00",
    "status": "completed",
-   "tournament": "BLAST Bounty 2026 Season 1"
+   "tournament": "BLAST Bounty 2026 Season 1 - round of 32"
   },
   {
    "bestof": 3,
@@ -1003,7 +1013,7 @@
    "source_id": "cs2-match-2389272",
    "start": "2026-01-18T12:45:00+00:00",
    "status": "completed",
-   "tournament": "BLAST Bounty 2026 Season 1"
+   "tournament": "BLAST Bounty 2026 Season 1 - round of 16"
   },
   {
    "bestof": 3,
@@ -1050,7 +1060,7 @@
    "source_id": "cs2-match-2389278",
    "start": "2026-01-23T17:50:00+00:00",
    "status": "completed",
-   "tournament": "BLAST Bounty 2026 Season 1 Finals"
+   "tournament": "BLAST Bounty 2026 Season 1 Finals - quarter-final"
   },
   {
    "bestof": 3,
@@ -1088,7 +1098,7 @@
    "source_id": "cs2-match-2389640",
    "start": "2026-01-31T16:45:00+00:00",
    "status": "completed",
-   "tournament": "IEM Kraków 2026"
+   "tournament": "IEM Kraków 2026 - upper bracket"
   },
   {
    "bestof": 3,
@@ -1126,7 +1136,7 @@
    "source_id": "cs2-match-2389647",
    "start": "2026-02-01T19:30:00+00:00",
    "status": "completed",
-   "tournament": "IEM Kraków 2026"
+   "tournament": "IEM Kraków 2026 - upper bracket"
   },
   {
    "bestof": 3,
@@ -1173,7 +1183,7 @@
    "source_id": "cs2-match-2389659",
    "start": "2026-02-03T15:30:00+00:00",
    "status": "completed",
-   "tournament": "IEM Kraków 2026"
+   "tournament": "IEM Kraków 2026 - upper bracket"
   },
   {
    "bestof": 3,
@@ -1220,7 +1230,7 @@
    "source_id": "cs2-match-2389663",
    "start": "2026-02-07T14:45:00+00:00",
    "status": "completed",
-   "tournament": "IEM Kraków 2026"
+   "tournament": "IEM Kraków 2026 - Semi-final"
   },
   {
    "bestof": 3,
@@ -1419,7 +1429,7 @@
    "source_id": "cs2-match-2391137",
    "start": "2026-03-13T20:30:00+00:00",
    "status": "completed",
-   "tournament": "ESL Pro League Season 23 Finals"
+   "tournament": "ESL Pro League Season 23 Finals - Quarter-final"
   },
   {
    "bestof": 3,
@@ -1457,7 +1467,7 @@
    "source_id": "cs2-match-2390816",
    "start": "2026-03-19T14:00:00+00:00",
    "status": "completed",
-   "tournament": "BLAST Open Rotterdam 2026"
+   "tournament": "BLAST Open Rotterdam 2026 - upper bracket"
   },
   {
    "bestof": 3,
@@ -1495,7 +1505,7 @@
    "source_id": "cs2-match-2391761",
    "start": "2026-03-21T18:35:00+00:00",
    "status": "completed",
-   "tournament": "BLAST Open Rotterdam 2026"
+   "tournament": "BLAST Open Rotterdam 2026 - upper bracket"
   },
   {
    "bestof": 3,
@@ -1533,7 +1543,7 @@
    "source_id": "cs2-match-2391766",
    "start": "2026-03-22T20:20:00+00:00",
    "status": "completed",
-   "tournament": "BLAST Open Rotterdam 2026"
+   "tournament": "BLAST Open Rotterdam 2026 - lower bracket"
   },
   {
    "bestof": 3,
@@ -1571,7 +1581,7 @@
    "source_id": "cs2-match-2391770",
    "start": "2026-03-23T20:45:00+00:00",
    "status": "completed",
-   "tournament": "BLAST Open Rotterdam 2026"
+   "tournament": "BLAST Open Rotterdam 2026 - lower bracket"
   },
   {
    "bestof": 3,
@@ -1609,7 +1619,7 @@
    "source_id": "cs2-match-2393083",
    "start": "2026-04-13T15:30:00+00:00",
    "status": "completed",
-   "tournament": "IEM Rio 2026"
+   "tournament": "IEM Rio 2026 - upper bracket"
   },
   {
    "bestof": 3,
@@ -1647,7 +1657,7 @@
    "source_id": "cs2-match-2393226",
    "start": "2026-04-14T16:40:00+00:00",
    "status": "completed",
-   "tournament": "IEM Rio 2026"
+   "tournament": "IEM Rio 2026 - upper bracket"
   },
   {
    "bestof": 3,
@@ -1694,7 +1704,7 @@
    "source_id": "cs2-match-2393232",
    "start": "2026-04-15T13:00:00+00:00",
    "status": "completed",
-   "tournament": "IEM Rio 2026"
+   "tournament": "IEM Rio 2026 - lower bracket"
   },
   {
    "bestof": 3,
@@ -1732,7 +1742,7 @@
    "source_id": "cs2-match-2393237",
    "start": "2026-04-15T18:00:00+00:00",
    "status": "completed",
-   "tournament": "IEM Rio 2026"
+   "tournament": "IEM Rio 2026 - lower bracket"
   },
   {
    "bestof": 3,
@@ -1770,7 +1780,7 @@
    "source_id": "cs2-match-2393240",
    "start": "2026-04-17T15:00:00+00:00",
    "status": "completed",
-   "tournament": "IEM Rio 2026"
+   "tournament": "IEM Rio 2026 - Quarter-final"
   },
   {
    "bestof": 3,
@@ -1808,7 +1818,7 @@
    "source_id": "cs2-match-2393242",
    "start": "2026-04-18T15:00:00+00:00",
    "status": "completed",
-   "tournament": "IEM Rio 2026"
+   "tournament": "IEM Rio 2026 - Semi-final"
   },
   {
    "bestof": 5,
@@ -1855,7 +1865,7 @@
    "source_id": "cs2-match-2393245",
    "start": "2026-04-19T17:00:00+00:00",
    "status": "completed",
-   "tournament": "IEM Rio 2026"
+   "tournament": "IEM Rio 2026 - Grand final"
   },
   {
    "bestof": 3,
@@ -1978,7 +1988,7 @@
    "source_id": "cs2-match-2394138",
    "start": "2026-05-11T13:10:00+00:00",
    "status": "completed",
-   "tournament": "PGL Astana 2026"
+   "tournament": "PGL Astana 2026 - playoffs"
   },
   {
    "bestof": 3,
@@ -2016,7 +2026,7 @@
    "source_id": "cs2-match-2394150",
    "start": "2026-05-15T08:20:00+00:00",
    "status": "completed",
-   "tournament": "PGL Astana 2026"
+   "tournament": "PGL Astana 2026 - Quarter-final"
   },
   {
    "bestof": 3,
@@ -2054,7 +2064,7 @@
    "source_id": "cs2-match-2394153",
    "start": "2026-05-16T10:00:00+00:00",
    "status": "completed",
-   "tournament": "PGL Astana 2026"
+   "tournament": "PGL Astana 2026 - Semi-final"
   },
   {
    "bestof": 5,
@@ -2101,7 +2111,7 @@
    "source_id": "cs2-match-2394156",
    "start": "2026-05-17T11:00:00+00:00",
    "status": "completed",
-   "tournament": "PGL Astana 2026"
+   "tournament": "PGL Astana 2026 - Grand final"
   },
   {
    "bestof": 1,
@@ -2329,7 +2339,7 @@
    "source_id": "cs2-match-2394986",
    "start": "2026-06-13T18:55:00+00:00",
    "status": "completed",
-   "tournament": "IEM Cologne Major 2026"
+   "tournament": "IEM Cologne Major 2026 - playoffs"
   },
   {
    "bestof": 3,
@@ -2376,7 +2386,7 @@
    "source_id": "cs2-match-2394998",
    "start": "2026-06-19T13:45:00+00:00",
    "status": "completed",
-   "tournament": "IEM Cologne Major 2026"
+   "tournament": "IEM Cologne Major 2026 - Quarter-final"
   },
   {
    "bestof": 3,
@@ -2423,7 +2433,7 @@
    "source_id": "cs2-match-2395001",
    "start": "2026-06-20T17:00:00+00:00",
    "status": "completed",
-   "tournament": "IEM Cologne Major 2026"
+   "tournament": "IEM Cologne Major 2026 - Semi-final"
   },
   {
    "bestof": 3,
@@ -2470,7 +2480,7 @@
    "source_id": "cs2-match-2396006",
    "start": "2026-07-23T18:05:00+00:00",
    "status": "completed",
-   "tournament": "BLAST Bounty 2026 Season 2"
+   "tournament": "BLAST Bounty 2026 Season 2 - round of 32"
   },
   {
    "bestof": 3,
@@ -2517,7 +2527,7 @@
    "source_id": "cs2-match-2396014",
    "start": "2026-07-26T16:35:00+00:00",
    "status": "completed",
-   "tournament": "BLAST Bounty 2026 Season 2"
+   "tournament": "BLAST Bounty 2026 Season 2 - round of 16"
   },
   {
    "bestof": 3,
@@ -2555,7 +2565,7 @@
    "source_id": "cs2-match-2396018",
    "start": "2026-07-30T13:00:00+00:00",
    "status": "completed",
-   "tournament": "BLAST Bounty 2026 Season 2 Finals"
+   "tournament": "BLAST Bounty 2026 Season 2 Finals - quarter-final"
   },
   {
    "bestof": 3,
@@ -2602,7 +2612,7 @@
    "source_id": "cs2-match-2396020",
    "start": "2026-08-01T10:30:00+00:00",
    "status": "completed",
-   "tournament": "BLAST Bounty 2026 Season 2 Finals"
+   "tournament": "BLAST Bounty 2026 Season 2 Finals - semi-final"
   },
   {
    "bestof": 5,
@@ -2658,7 +2668,7 @@
    "source_id": "cs2-match-2396021",
    "start": "2026-08-02T10:30:00+00:00",
    "status": "completed",
-   "tournament": "BLAST Bounty 2026 Season 2 Finals"
+   "tournament": "BLAST Bounty 2026 Season 2 Finals - Grand final"
   },
   {
    "bestof": 1,
@@ -2685,9 +2695,9 @@
     1
    ],
    "source_id": "cs2-match-2396559",
-   "start": "2026-08-12T11:23:54+00:00",
+   "start": "2026-08-12T11:07:04.401000+00:00",
    "status": "completed",
-   "tournament": "Esports World Cup 2026"
+   "tournament": "Esports World Cup 2026 - upper bracket"
   },
   {
    "bestof": 3,
@@ -2697,7 +2707,26 @@
    "key": "b5b7bdfd054dd800",
    "left": "Luminosity",
    "location": "Paris, France",
-   "maps": [],
+   "maps": [
+    {
+     "map": "Ancient",
+     "note": "",
+     "number": 1,
+     "scores": [
+      3,
+      13
+     ]
+    },
+    {
+     "map": "Dust2",
+     "note": "",
+     "number": 2,
+     "scores": [
+      15,
+      19
+     ]
+    }
+   ],
    "right": "Spirit",
    "score": [
     0,
@@ -2706,7 +2735,7 @@
    "source_id": "cs2-match-2396577",
    "start": "2026-08-13T11:00:00+00:00",
    "status": "completed",
-   "tournament": "Esports World Cup 2026"
+   "tournament": "Esports World Cup 2026 - Group A"
   },
   {
    "bestof": 3,
@@ -2772,26 +2801,45 @@
    "source_id": "cs2-match-2396591",
    "start": "2026-08-15T18:10:00+00:00",
    "status": "completed",
-   "tournament": "Esports World Cup 2026"
+   "tournament": "Esports World Cup 2026 - lower bracket"
   },
   {
-   "bestof": null,
+   "bestof": 3,
    "data_note": "",
-   "duration_hours": 2.0,
+   "duration_hours": 2.5,
    "finished": true,
    "key": "588ea193607533b5",
    "left": "B8",
-   "location": "",
-   "maps": [],
+   "location": "Paris, France",
+   "maps": [
+    {
+     "map": "Dust2",
+     "note": "",
+     "number": 1,
+     "scores": [
+      9,
+      13
+     ]
+    },
+    {
+     "map": "Mirage",
+     "note": "",
+     "number": 2,
+     "scores": [
+      9,
+      13
+     ]
+    }
+   ],
    "right": "Spirit",
    "score": [
     0,
     2
    ],
    "source_id": "cs2-match-2396606",
-   "start": "2026-08-20T13:55:00+00:00",
+   "start": "2026-08-20T13:30:00+00:00",
    "status": "completed",
-   "tournament": "未知赛事"
+   "tournament": "Esports World Cup 2026 - Round of 16"
   },
   {
    "bestof": 3,
@@ -2838,7 +2886,7 @@
    "source_id": "cs2-match-2396610",
    "start": "2026-08-21T16:30:00+00:00",
    "status": "completed",
-   "tournament": "Esports World Cup 2026"
+   "tournament": "Esports World Cup 2026 - Quarter-final"
   },
   {
    "bestof": 3,
@@ -2876,7 +2924,7 @@
    "source_id": "cs2-match-2396612",
    "start": "2026-08-22T18:00:00+00:00",
    "status": "completed",
-   "tournament": "Esports World Cup 2026"
+   "tournament": "Esports World Cup 2026 - Semi-final"
   },
   {
    "bestof": 5,
@@ -2932,7 +2980,7 @@
    "source_id": "cs2-match-2396614",
    "start": "2026-08-23T12:15:00+00:00",
    "status": "completed",
-   "tournament": "Esports World Cup 2026"
+   "tournament": "Esports World Cup 2026 - Grand final"
   },
   {
    "bestof": 3,
@@ -2970,7 +3018,7 @@
    "source_id": "cs2-match-2396924",
    "start": "2026-08-26T11:55:00+00:00",
    "status": "completed",
-   "tournament": "BLAST Open Porto 2026"
+   "tournament": "BLAST Open Porto 2026 - upper bracket"
   },
   {
    "bestof": 3,
@@ -3008,7 +3056,7 @@
    "source_id": "cs2-match-2396932",
    "start": "2026-08-28T11:50:00+00:00",
    "status": "completed",
-   "tournament": "BLAST Open Porto 2026"
+   "tournament": "BLAST Open Porto 2026 - upper bracket"
   },
   {
    "bestof": 3,
@@ -3046,7 +3094,7 @@
    "source_id": "cs2-match-2396943",
    "start": "2026-08-31T09:00:00+00:00",
    "status": "completed",
-   "tournament": "BLAST Open Porto 2026"
+   "tournament": "BLAST Open Porto 2026 - upper bracket"
   },
   {
    "bestof": 3,
@@ -3084,7 +3132,7 @@
    "source_id": "cs2-match-2396949",
    "start": "2026-09-05T14:00:00+00:00",
    "status": "completed",
-   "tournament": "BLAST Open Porto 2026"
+   "tournament": "BLAST Open Porto 2026 - Semi-final"
   },
   {
    "bestof": 5,
@@ -3140,7 +3188,7 @@
    "source_id": "cs2-match-2396951",
    "start": "2026-09-06T14:00:00+00:00",
    "status": "completed",
-   "tournament": "BLAST Open Porto 2026"
+   "tournament": "BLAST Open Porto 2026 - Grand final"
   },
   {
    "bestof": 3,
@@ -3346,7 +3394,7 @@
     0
    ],
    "source_id": "cs2-match-2398749",
-   "start": "2026-10-07T20:10:32+00:00",
+   "start": "2026-10-07T18:08:01.387000+00:00",
    "status": "completed",
    "tournament": "ESL Pro League Season 24"
   },
@@ -3518,7 +3566,7 @@
    "source_id": "cs2-match-2399721",
    "start": "2026-10-24T10:35:00+00:00",
    "status": "completed",
-   "tournament": "PGL Masters Bucharest 2026"
+   "tournament": "PGL Masters Bucharest 2026 - Swiss round 1"
   },
   {
    "bestof": 3,
@@ -3556,7 +3604,7 @@
    "source_id": "cs2-match-2399727",
    "start": "2026-10-25T08:00:00+00:00",
    "status": "completed",
-   "tournament": "PGL Masters Bucharest 2026"
+   "tournament": "PGL Masters Bucharest 2026 - Swiss round 2"
   },
   {
    "bestof": 3,
@@ -3603,7 +3651,7 @@
    "source_id": "cs2-match-2399739",
    "start": "2026-10-26T13:40:00+00:00",
    "status": "completed",
-   "tournament": "PGL Masters Bucharest 2026"
+   "tournament": "PGL Masters Bucharest 2026 - Swiss round 3"
   },
   {
    "bestof": 3,
@@ -3650,7 +3698,7 @@
    "source_id": "cs2-match-2399745",
    "start": "2026-10-27T14:35:00+00:00",
    "status": "completed",
-   "tournament": "PGL Masters Bucharest 2026"
+   "tournament": "PGL Masters Bucharest 2026 - Swiss round 4"
   },
   {
    "bestof": 3,
@@ -3697,7 +3745,7 @@
    "source_id": "cs2-match-2399751",
    "start": "2026-10-28T16:00:00+00:00",
    "status": "completed",
-   "tournament": "PGL Masters Bucharest 2026"
+   "tournament": "PGL Masters Bucharest 2026 - playoffs"
   },
   {
    "bestof": 3,
@@ -3744,7 +3792,7 @@
    "source_id": "cs2-match-2399853",
    "start": "2026-11-11T06:30:00+00:00",
    "status": "completed",
-   "tournament": "BLAST Rivals 2026 Season 2"
+   "tournament": "BLAST Rivals 2026 Season 2 - upper bracket"
   },
   {
    "bestof": 3,
@@ -3791,7 +3839,7 @@
    "source_id": "cs2-match-2400203",
    "start": "2026-11-12T10:40:00+00:00",
    "status": "completed",
-   "tournament": "BLAST Rivals 2026 Season 2"
+   "tournament": "BLAST Rivals 2026 Season 2 - upper bracket"
   },
   {
    "bestof": 3,
@@ -3829,7 +3877,7 @@
    "source_id": "cs2-match-2400206",
    "start": "2026-11-14T08:00:00+00:00",
    "status": "completed",
-   "tournament": "BLAST Rivals 2026 Season 2"
+   "tournament": "BLAST Rivals 2026 Season 2 - Semi-final"
   },
   {
    "bestof": 5,
@@ -3876,7 +3924,231 @@
    "source_id": "cs2-match-2400208",
    "start": "2026-11-15T08:00:00+00:00",
    "status": "completed",
-   "tournament": "BLAST Rivals 2026 Season 2"
+   "tournament": "BLAST Rivals 2026 Season 2 - Grand final"
+  },
+  {
+   "bestof": 3,
+   "data_note": "",
+   "duration_hours": 2.5,
+   "finished": true,
+   "key": "487082c2d9e68121",
+   "left": "Spirit",
+   "location": "Singapore",
+   "maps": [
+    {
+     "map": "Ancient",
+     "note": "",
+     "number": 1,
+     "scores": [
+      13,
+      4
+     ]
+    },
+    {
+     "map": "Mirage",
+     "note": "",
+     "number": 2,
+     "scores": [
+      13,
+      11
+     ]
+    }
+   ],
+   "right": "Astralis",
+   "score": [
+    2,
+    0
+   ],
+   "source_id": "cs2-match-2400758",
+   "start": "2026-12-02T07:20:00+00:00",
+   "status": "completed",
+   "tournament": "PGL Major Singapore 2026 - Swiss round 1"
+  },
+  {
+   "bestof": 3,
+   "data_note": "",
+   "duration_hours": 2.5,
+   "finished": true,
+   "key": "1561519e17e06fc8",
+   "left": "Spirit",
+   "location": "Singapore",
+   "maps": [
+    {
+     "map": "Cache",
+     "note": "",
+     "number": 1,
+     "scores": [
+      13,
+      8
+     ]
+    },
+    {
+     "map": "Nuke",
+     "note": "",
+     "number": 2,
+     "scores": [
+      16,
+      12
+     ]
+    }
+   ],
+   "right": "Nemiga",
+   "score": [
+    2,
+    0
+   ],
+   "source_id": "cs2-match-2400764",
+   "start": "2026-12-03T03:55:27.378000+00:00",
+   "status": "completed",
+   "tournament": "PGL Major Singapore 2026 - Swiss round 2"
+  },
+  {
+   "bestof": 3,
+   "data_note": "",
+   "duration_hours": 2.5,
+   "finished": true,
+   "key": "56aad301b5ff7ad2",
+   "left": "FUT",
+   "location": "Singapore",
+   "maps": [
+    {
+     "map": "Dust2",
+     "note": "",
+     "number": 1,
+     "scores": [
+      13,
+      8
+     ]
+    },
+    {
+     "map": "Cache",
+     "note": "",
+     "number": 2,
+     "scores": [
+      4,
+      13
+     ]
+    },
+    {
+     "map": "Anubis",
+     "note": "",
+     "number": 3,
+     "scores": [
+      13,
+      9
+     ]
+    }
+   ],
+   "right": "Spirit",
+   "score": [
+    2,
+    1
+   ],
+   "source_id": "cs2-match-2400776",
+   "start": "2026-12-04T10:57:35.186000+00:00",
+   "status": "completed",
+   "tournament": "PGL Major Singapore 2026 - Swiss round 3"
+  },
+  {
+   "bestof": 3,
+   "data_note": "",
+   "duration_hours": 2.5,
+   "finished": true,
+   "key": "ecd3b8719a6ca64b",
+   "left": "G2",
+   "location": "Singapore",
+   "maps": [
+    {
+     "map": "Nuke",
+     "note": "",
+     "number": 1,
+     "scores": [
+      16,
+      14
+     ]
+    },
+    {
+     "map": "Ancient",
+     "note": "",
+     "number": 2,
+     "scores": [
+      13,
+      11
+     ]
+    }
+   ],
+   "right": "Spirit",
+   "score": [
+    2,
+    0
+   ],
+   "source_id": "cs2-match-2400784",
+   "start": "2026-12-05T11:20:00+00:00",
+   "status": "completed",
+   "tournament": "PGL Major Singapore 2026 - Swiss round 4"
+  },
+  {
+   "bestof": 3,
+   "data_note": "",
+   "duration_hours": 2.5,
+   "finished": true,
+   "key": "687e15a73b8e0cb4",
+   "left": "MOUZ",
+   "location": "Singapore",
+   "maps": [
+    {
+     "map": "Ancient",
+     "note": "",
+     "number": 1,
+     "scores": [
+      13,
+      9
+     ]
+    },
+    {
+     "map": "Mirage",
+     "note": "",
+     "number": 2,
+     "scores": [
+      2,
+      13
+     ]
+    },
+    {
+     "map": "Dust2",
+     "note": "",
+     "number": 3,
+     "scores": [
+      9,
+      13
+     ]
+    }
+   ],
+   "right": "Spirit",
+   "score": [
+    1,
+    2
+   ],
+   "source_id": "cs2-match-2400788",
+   "start": "2026-12-06T12:17:22.694000+00:00",
+   "status": "completed",
+   "tournament": "PGL Major Singapore 2026 - Swiss round 5"
+  },
+  {
+   "bestof": null,
+   "data_note": "",
+   "duration_hours": 2.0,
+   "finished": false,
+   "key": "dbde4e4df6743241",
+   "left": "FURIA",
+   "location": "Singapore",
+   "maps": [],
+   "right": "Spirit",
+   "score": null,
+   "source_id": "cs2-match-2400792",
+   "start": "2026-12-11T12:00:00+00:00",
+   "status": "upcoming",
+   "tournament": "PGL Major Singapore 2026"
   }
  ],
  "team": "Team Spirit",
